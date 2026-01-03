@@ -1,0 +1,9 @@
+timestamp,city,temp_c,humidity,condition,description
+2025-12-09T05:08:25.243625,"Hyderabad,IN",26.23,27,Haze,haze
+2025-12-12T15:17:24.403865,"Hyderabad,IN",16.23,59,Haze,haze
+2025-12-12T15:23:38.719998,"Hyderabad,IN",16.23,59,Haze,haze
+2025-12-12T15:43:13.980127,"Hyderabad,IN",16.23,59,Haze,haze
+2025-12-28T10:20:21.812061,"Hyderabad,IN",26.23,31,Haze,haze
+2025-12-28T10:24:50.018880,"Andhra pradesh,IN",24.49,37,Clear,clear sky
+2025-12-28T11:00:50.635167,"Hyderabad,IN",25.23,38,Haze,haze
+2025-12-28T11:20:18.336934,"Hyderabad,IN",25.23,41,Haze,haze
